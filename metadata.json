@@ -1,0 +1,6 @@
+{
+  "name": "Stockity AI Analyzer",
+  "description": "Platform analisis trading CFD dengan candlestick chart, indikator teknikal matematis, deteksi sinyal BUY/SELL/WAIT, manajemen risiko Entry/SL/TP, dan penjelasan AI opsional.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
